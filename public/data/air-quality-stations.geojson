@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generatedAt": "2026-12-04T00:52:59.346648+00:00",
+ "generatedAt": "2026-12-04T13:30:09.897784+00:00",
  "source": "Golemio / Operátor ICT (Pražská datová platforma)",
  "features": [
   {
@@ -16,24 +16,16 @@
     "id": "ABREA",
     "name": "Praha 6-Břevnov",
     "district": "praha-6",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
-      "type": "NOx",
-      "value": 100.8
-     },
-     {
-      "type": "NO2",
-      "value": 29.3
-     },
-     {
       "type": "PM10",
-      "value": 40.3
+      "value": 20.8
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -66,7 +58,7 @@
       "value": 9.8
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -82,24 +74,24 @@
     "id": "ACHOA",
     "name": "Praha 4-Chodov",
     "district": "praha-11",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 58.3
+      "value": 36
      },
      {
       "type": "NO2",
-      "value": 19.3
+      "value": 24.7
      },
      {
       "type": "PM10",
-      "value": 66.3
+      "value": 21.3
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -115,24 +107,24 @@
     "id": "AKALA",
     "name": "Praha 8-Karlín",
     "district": "praha-8",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 73.3
+      "value": 62.7
      },
      {
       "type": "NO2",
-      "value": 23.9
+      "value": 35.4
      },
      {
       "type": "PM10",
-      "value": 88.5
+      "value": 20.5
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -148,20 +140,69 @@
     "id": "AKOBA",
     "name": "Praha 8-Kobylisy",
     "district": "praha-8",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
+      "type": "NOx",
+      "value": 45.5
+     },
+     {
+      "type": "NO2",
+      "value": 31.4
+     },
+     {
       "type": "O3",
-      "value": 3.4
+      "value": 12.4
      },
      {
       "type": "PM10",
-      "value": 105.7
+      "value": 7.1
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.430673,
+     50.072388
+    ]
+   },
+   "properties": {
+    "id": "ALEGA",
+    "name": "Praha 2-Legerova (hot spot)",
+    "district": "praha-2",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
+    "components": [
+     {
+      "type": "CO",
+      "value": 1005
+     },
+     {
+      "type": "NOx",
+      "value": 175.4
+     },
+     {
+      "type": "NO2",
+      "value": 47.4
+     },
+     {
+      "type": "PM10",
+      "value": 29.6
+     },
+     {
+      "type": "PM2_5",
+      "value": 24.4
+     }
+    ],
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -214,40 +255,40 @@
     "id": "ALIBA",
     "name": "Praha 4-Libuš",
     "district": "praha-12",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "CO",
-      "value": 743
+      "value": 567
      },
      {
       "type": "NOx",
-      "value": 29.1
+      "value": 42.8
      },
      {
       "type": "NO2",
-      "value": 20.7
+      "value": 29.3
      },
      {
       "type": "O3",
-      "value": 1
+      "value": 12.2
      },
      {
       "type": "PM10",
-      "value": 49.6
+      "value": 15.2
      },
      {
       "type": "PM2_5",
-      "value": 28.8
+      "value": 12.4
      },
      {
       "type": "SO2",
       "value": 1.3
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -263,24 +304,24 @@
     "id": "APRUA",
     "name": "Praha 10-Průmyslová",
     "district": "praha-15",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 41.9
+      "value": 62.2
      },
      {
       "type": "NO2",
-      "value": 20.5
+      "value": 32.5
      },
      {
       "type": "PM10",
-      "value": 59.1
+      "value": 15.5
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -296,24 +337,24 @@
     "id": "AREPA",
     "name": "Praha 1-n. Republiky",
     "district": "praha-1",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 98.7
+      "value": 67.9
      },
      {
       "type": "NO2",
-      "value": 26.4
+      "value": 35
      },
      {
       "type": "PM10",
-      "value": 93
+      "value": 36.4
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -362,36 +403,36 @@
     "id": "ARIEA",
     "name": "Praha 2-Riegrovy sady",
     "district": "praha-2",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 85.1
+      "value": 56.4
      },
      {
       "type": "NO2",
-      "value": 27
+      "value": 36.7
      },
      {
       "type": "O3",
-      "value": 2.4
+      "value": 8.6
      },
      {
       "type": "PM10",
-      "value": 82.1
+      "value": 29.9
      },
      {
       "type": "PM2_5",
-      "value": 38.2
+      "value": 13.1
      },
      {
       "type": "SO2",
       "value": 1.3
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -446,18 +487,18 @@
     "components": [
      {
       "type": "O3",
-      "value": 2.6
+      "value": 9
      },
      {
       "type": "PM10",
-      "value": 38.7
+      "value": 34.8
      },
      {
       "type": "PM2_5",
-      "value": 33.5
+      "value": 13.7
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -479,10 +520,10 @@
     "components": [
      {
       "type": "O3",
-      "value": 4.4
+      "value": 16.4
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -498,24 +539,24 @@
     "id": "AVRSA",
     "name": "Praha 10-Vršovice",
     "district": "praha-10",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 93
+      "value": 70.2
      },
      {
       "type": "NO2",
-      "value": 24.5
+      "value": 37.7
      },
      {
       "type": "PM10",
-      "value": 81.9
+      "value": 14.5
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   },
   {
@@ -531,24 +572,28 @@
     "id": "AVYNA",
     "name": "Praha 9-Vysočany",
     "district": "praha-9",
-    "aqIndex": 2,
-    "aqLabel": "dobrá",
-    "aqColor": "#5FE0CF",
+    "aqIndex": 1,
+    "aqLabel": "velmi dobrá",
+    "aqColor": "#19B8CE",
     "components": [
      {
       "type": "NOx",
-      "value": 61.8
+      "value": 89.5
      },
      {
       "type": "NO2",
-      "value": 23.9
+      "value": 39.6
+     },
+     {
+      "type": "O3",
+      "value": 7
      },
      {
       "type": "PM10",
-      "value": 48.5
+      "value": 3.8
      }
     ],
-    "updatedAt": "2026-12-04T00:50:01.773Z"
+    "updatedAt": "2026-12-04T12:50:01.372Z"
    }
   }
  ]
