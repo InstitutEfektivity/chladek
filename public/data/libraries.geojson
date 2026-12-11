@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generatedAt": "2026-12-10T21:25:26Z",
+ "generatedAt": "2026-12-11T22:27:36Z",
  "source": "Golemio / Mestska knihovna v Praze (Prazska datova platforma)",
  "features": [
   {
@@ -8642,7 +8642,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8652,7 +8652,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8662,7 +8662,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8672,7 +8672,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8682,7 +8682,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9022,7 +9022,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": false,
+      "is_default": true,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9032,7 +9032,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": false,
+      "is_default": true,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9042,7 +9042,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": false,
+      "is_default": true,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9052,7 +9052,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": false,
+      "is_default": true,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9062,39 +9062,9 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": false,
+      "is_default": true,
       "valid_from": null,
       "valid_through": null,
-      "type": "standard"
-     },
-     {
-      "day_of_week": "Monday",
-      "opens": "13:00",
-      "closes": "19:00",
-      "description": "Zavřeno z provozních důvodů od 3. do 4. 12. 2026",
-      "is_default": true,
-      "valid_from": "2026-12-02T23:00:00.000Z",
-      "valid_through": "2026-12-03T23:00:00.000Z",
-      "type": "standard"
-     },
-     {
-      "day_of_week": "Tuesday",
-      "opens": "09:00",
-      "closes": "16:00",
-      "description": "Zavřeno z provozních důvodů od 3. do 4. 12. 2026",
-      "is_default": true,
-      "valid_from": "2026-12-02T23:00:00.000Z",
-      "valid_through": "2026-12-03T23:00:00.000Z",
-      "type": "standard"
-     },
-     {
-      "day_of_week": "Wednesday",
-      "opens": "12:00",
-      "closes": "19:00",
-      "description": "Zavřeno z provozních důvodů od 3. do 4. 12. 2026",
-      "is_default": true,
-      "valid_from": "2026-12-02T23:00:00.000Z",
-      "valid_through": "2026-12-03T23:00:00.000Z",
       "type": "standard"
      },
      {
