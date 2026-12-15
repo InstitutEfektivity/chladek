@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chladek - lekarny (SUKL, autoritativni; AC z titulu uchovavani leciv)",
   "attribution": "Zdroj: SUKL (Seznam lekaren); souradnice (c) OpenStreetMap prispevatele (ODbL)",
-  "generated": "2026-11-16T16:43:01Z",
-  "count": 175
+  "generated": "2026-12-15T02:49:49Z",
+  "count": 233
  },
  "features": [
   {
@@ -632,6 +632,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995910",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Lhotecká 2109/2d, 14300 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.450209,
      50.102468
     ]
@@ -657,9 +677,89 @@
     ]
    },
    "properties": {
+    "id": "sukl-1995990",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Senovážné náměstí 869/28, 11000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
     "id": "sukl-4995016",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Novodvorská 434/149, 14200 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995092",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Africká 687/36, 16000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995091",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Čumpelíkova 1764/2, 18200 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995011",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Chodovická 2311/30, 19300 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -712,6 +812,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-4995270",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Olbrachtova 1929/62, 14000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995091",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Mařákova 252/2, 16000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.559948,
      50.038825
     ]
@@ -720,6 +860,26 @@
     "id": "sukl-10995004",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Ohmova 271/2, 10900 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-03995140",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vinohradská 2828/151, 13000 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -752,6 +912,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995490",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Zdislavická 963/1, 14200 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995910",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Hostinského 1533/4, 15500 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.501551,
      50.137433
     ]
@@ -772,6 +972,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-07995170",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Dukelských hrdinů 406/23, 17000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995290",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Žitavského 497, 15600 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.446654,
      50.102359
     ]
@@ -780,6 +1020,26 @@
     "id": "sukl-07995570",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Tovární 1342/12, 17000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-01995840",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Hybernská 1014/13, 11000 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -832,6 +1092,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995960",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Walterovo náměstí 329/1, 15800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-03995110",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Hartigova 2427/205, 13000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995002",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Skandinávská 144/25, 15500 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995740",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Evropská 866/71, 16000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995520",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Řevnická 121/1, 15521 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.423988,
      50.099896
     ]
@@ -852,6 +1212,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995210",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Sárská 133/5, 15500 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.490767,
      50.074143
     ]
@@ -860,6 +1240,206 @@
     "id": "sukl-10995310",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Starostrašnická 164/38, 10000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-02995770",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Ječná 550/1, 12000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995690",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vojenova 2540/8, 18000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995010",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Sluneční náměstí 2561/3, 15800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-10996190",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Kutnohorská 531, 10900 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-10996010",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Jabloňová 2137/13, 10600 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995101",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Křižíkova 2136/2a, 18600 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-02995830",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Bělehradská 479/114, 12000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995870",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "F.V.Veselého 2720/13, 19300 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995370",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Kostelecká 822/75, 19600 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995260",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vrážská 1643/2a, 15300 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -892,6 +1472,86 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995102",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Lodžská 850/6, 18100 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995080",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Poděbradská 489/116, 19800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-10996090",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Švehlova 1391/32, 10200 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995470",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Lodžská 399/26, 18100 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.449855,
      50.084567
     ]
@@ -900,6 +1560,166 @@
     "id": "sukl-03995970",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Seifertova 612/89, 13000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995004",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Chilská 1061, 14900 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995700",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Ďáblická 1061, 18200 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-08995350",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Voctářova 2401/8, 18000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-01995920",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Spálená 108/51, 11000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995760",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vítězné náměstí 1145/8, 16000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04996130",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Dobronická 504, 14800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995120",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Krčská 1079/59, 14000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04996010",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Michnova 1622/4, 14900 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -941,6 +1761,46 @@
     "name": "Dr.Max LÉKÁRNA",
     "address": "Komunardů 1467/40, 17000 Praha",
     "web": "https://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995630",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Sokolovská 351/213, 19000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-03995920",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vinohradská 2577/178, 13000 Praha",
+    "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
     "tier": "A",
@@ -1032,6 +1892,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995530",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Suchdolské náměstí 445/7, 16500 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.429618,
      50.089742
     ]
@@ -1052,6 +1932,46 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-01995600",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Na Poříčí 1048/30, 11000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995640",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Radlická 520/117, 15800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.418745,
      50.07501
     ]
@@ -1060,6 +1980,86 @@
     "id": "sukl-02995640",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Karlovo náměstí 313/8, 12000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-10995980",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Přetlucká 3295/50, 10000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-06995450",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Pod Paťankou 2743/1b, 16000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-05995440",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Plzeňská 233/8, 15000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-01995520",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vodičkova 792/40, 11000 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",
@@ -1152,6 +2152,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995810",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "U plynárny 1432/64, 14000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995510",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "V třešňovce 232/2, 19000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995160",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Soukalova 3355/3, 14300 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995150",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Hviezdoslavova 1600/6, 14900 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-04995010",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Čestmírova 363/1, 14000 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.419809,
      50.082685
     ]
@@ -1232,6 +2332,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995050",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Vajgarská 1141, 19800 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.52827,
      50.033115
     ]
@@ -1260,6 +2380,46 @@
     "id": "sukl-06995270",
     "name": "Dr.Max LÉKÁRNA",
     "address": "Makovského 1349/2a, 16300 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-10995800",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Veronské nám. 403, 10900 Praha",
+    "web": "http://www.drmax.cz",
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.434173,
+     50.024059
+    ]
+   },
+   "properties": {
+    "id": "sukl-09995390",
+    "name": "Dr.Max LÉKÁRNA",
+    "address": "Mochovská 535/38, 19800 Praha",
     "web": "http://www.drmax.cz",
     "pohotovost": false,
     "cooling": "ac",

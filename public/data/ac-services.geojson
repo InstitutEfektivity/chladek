@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chladek - klimatizovane sluzby/provozovny jako body (supermarket, banka, fitness, hotel 4*/5*)",
   "attribution": "(c) OpenStreetMap prispevatele (ODbL)",
-  "generated": "2026-11-16T16:42:28Z",
-  "count": 799
+  "generated": "2026-12-15T02:49:03Z",
+  "count": 798
  },
  "features": [
   {
@@ -504,26 +504,6 @@
     "cooling": "ac",
     "tier": "A",
     "address": null,
-    "source": "OSM"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     14.494651,
-     50.042205
-    ]
-   },
-   "properties": {
-    "id": "osm-node-296471920",
-    "name": "Můj obchod",
-    "brand": null,
-    "kind": "supermarket",
-    "cooling": "ac",
-    "tier": "A",
-    "address": "Blažimská 3141/8",
     "source": "OSM"
    }
   },
@@ -1832,8 +1812,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.449184,
-     50.043548
+     14.449136,
+     50.043755
     ]
    },
    "properties": {
@@ -2758,8 +2738,8 @@
    },
    "properties": {
     "id": "osm-node-524515731",
-    "name": "UniCredit",
-    "brand": "UniCredit",
+    "name": "UniCredit Bank",
+    "brand": "UniCredit Bank",
     "kind": "bank",
     "cooling": "ac",
     "tier": "A",
@@ -4332,6 +4312,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.453328,
+     50.04891
+    ]
+   },
+   "properties": {
+    "id": "osm-node-1718463425",
+    "name": "UniCredit Bank",
+    "brand": "UniCredit Bank",
+    "kind": "bank",
+    "cooling": "ac",
+    "tier": "A",
+    "address": null,
+    "source": "OSM"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.418597,
      50.074389
     ]
@@ -4483,7 +4483,7 @@
     "kind": "bank",
     "cooling": "ac",
     "tier": "A",
-    "address": null,
+    "address": "Novodvorská 434/149",
     "source": "OSM"
    }
   },
@@ -4503,7 +4503,7 @@
     "kind": "bank",
     "cooling": "ac",
     "tier": "A",
-    "address": null,
+    "address": "Novodvorská 1800/136",
     "source": "OSM"
    }
   },
@@ -5898,7 +5898,7 @@
    },
    "properties": {
     "id": "osm-node-3152681842",
-    "name": "One Room Hotel",
+    "name": "Sky Suite",
     "brand": null,
     "kind": "hotel",
     "cooling": "ac",
@@ -9652,13 +9652,13 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.305705,
-     50.047565
+     14.305656,
+     50.04747
     ]
    },
    "properties": {
     "id": "osm-node-7569478978",
-    "name": "Fitness Stodůlky",
+    "name": "Form Factory",
     "brand": "Form Factory",
     "kind": "fitness",
     "cooling": "ac",
@@ -12972,26 +12972,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.484747,
-     50.03735
-    ]
-   },
-   "properties": {
-    "id": "osm-node-13593231998",
-    "name": "Večerka",
-    "brand": null,
-    "kind": "supermarket",
-    "cooling": "ac",
-    "tier": "A",
-    "address": "Babákova",
-    "source": "OSM"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      14.49414,
      50.036237
     ]
@@ -13772,18 +13752,18 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.432048,
-     50.062773
+     14.476277,
+     50.038328
     ]
    },
    "properties": {
-    "id": "osm-way-8102319",
-    "name": "Grand Hotel Prague Towers",
-    "brand": "Czech Inn Hotels",
-    "kind": "hotel",
+    "id": "osm-node-14427483253",
+    "name": "Max Fitness",
+    "brand": null,
+    "kind": "fitness",
     "cooling": "ac",
     "tier": "B",
-    "address": "Kongresová 1655/1",
+    "address": null,
     "source": "OSM"
    }
   },
@@ -13992,7 +13972,7 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.46536,
+     14.465264,
      50.090161
     ]
    },

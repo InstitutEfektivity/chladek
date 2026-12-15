@@ -3,7 +3,7 @@
  "metadata": {
   "title": "Chladek - znackove klimatizovane prodejny jako body (drogerie, elektro)",
   "attribution": "(c) OpenStreetMap prispevatele (ODbL)",
-  "generated": "2026-11-16T16:40:01Z",
+  "generated": "2026-12-15T02:46:53Z",
   "count": 176
  },
  "features": [
@@ -2958,7 +2958,7 @@
     "type": "Point",
     "coordinates": [
      14.48806,
-     50.04672
+     50.046819
     ]
    },
    "properties": {
