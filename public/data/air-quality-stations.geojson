@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generatedAt": "2026-12-20T16:59:15.551659+00:00",
+ "generatedAt": "2026-12-20T20:28:56.876330+00:00",
  "source": "Golemio / Operátor ICT (Pražská datová platforma)",
  "features": [
   {
@@ -21,19 +21,11 @@
     "aqColor": "#19B8CE",
     "components": [
      {
-      "type": "NOx",
-      "value": 34
-     },
-     {
-      "type": "NO2",
-      "value": 24.1
-     },
-     {
       "type": "PM10",
-      "value": 11.6
+      "value": 6.3
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -66,7 +58,7 @@
       "value": 9.8
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -88,18 +80,18 @@
     "components": [
      {
       "type": "NOx",
-      "value": 27.4
+      "value": 24.9
      },
      {
       "type": "NO2",
-      "value": 21.2
+      "value": 20.3
      },
      {
       "type": "PM10",
-      "value": 25.9
+      "value": 9.4
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -121,18 +113,18 @@
     "components": [
      {
       "type": "NOx",
-      "value": 63.1
+      "value": 64.7
      },
      {
       "type": "NO2",
-      "value": 27.4
+      "value": 29.3
      },
      {
       "type": "PM10",
-      "value": 22.2
+      "value": 24.8
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -154,22 +146,22 @@
     "components": [
      {
       "type": "NOx",
-      "value": 49.7
+      "value": 43
      },
      {
       "type": "NO2",
-      "value": 27.9
+      "value": 26.2
      },
      {
       "type": "O3",
-      "value": 3.2
+      "value": 3
      },
      {
       "type": "PM10",
-      "value": 15.7
+      "value": 32.9
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -191,26 +183,26 @@
     "components": [
      {
       "type": "CO",
-      "value": 1097
+      "value": 1041
      },
      {
       "type": "NOx",
-      "value": 125.9
+      "value": 102
      },
      {
       "type": "NO2",
-      "value": 31.4
+      "value": 31.9
      },
      {
       "type": "PM10",
-      "value": 24.2
+      "value": 26.4
      },
      {
       "type": "PM2_5",
-      "value": 22.5
+      "value": 24
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -269,34 +261,34 @@
     "components": [
      {
       "type": "CO",
-      "value": 694
+      "value": 725
      },
      {
       "type": "NOx",
-      "value": 21.6
+      "value": 20.5
      },
      {
       "type": "NO2",
-      "value": 16.6
+      "value": 17
      },
      {
       "type": "O3",
-      "value": 8.2
+      "value": 6.4
      },
      {
       "type": "PM10",
-      "value": 6.3
+      "value": 20.6
      },
      {
       "type": "PM2_5",
-      "value": 12.3
+      "value": 4.6
      },
      {
       "type": "SO2",
       "value": 6.7
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -318,18 +310,18 @@
     "components": [
      {
       "type": "NOx",
-      "value": 63.5
+      "value": 45.7
      },
      {
       "type": "NO2",
-      "value": 27
+      "value": 26.2
      },
      {
       "type": "PM10",
-      "value": 30.9
+      "value": 27.7
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -350,19 +342,15 @@
     "aqColor": "#19B8CE",
     "components": [
      {
-      "type": "NOx",
-      "value": 26.2
-     },
-     {
       "type": "NO2",
-      "value": 25.3
+      "value": 28.7
      },
      {
       "type": "PM10",
-      "value": 24.1
+      "value": 21.6
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -417,11 +405,11 @@
     "components": [
      {
       "type": "NOx",
-      "value": 39.6
+      "value": 35
      },
      {
       "type": "NO2",
-      "value": 23.7
+      "value": 24.5
      },
      {
       "type": "O3",
@@ -429,18 +417,18 @@
      },
      {
       "type": "PM10",
-      "value": 32.7
+      "value": 19.3
      },
      {
       "type": "PM2_5",
-      "value": 25.4
+      "value": 11.7
      },
      {
       "type": "SO2",
-      "value": 4.8
+      "value": 4
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -495,18 +483,18 @@
     "components": [
      {
       "type": "O3",
-      "value": 8
+      "value": 5.8
      },
      {
       "type": "PM10",
-      "value": 12.3
+      "value": 13.4
      },
      {
       "type": "PM2_5",
-      "value": 8.4
+      "value": 24
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -528,14 +516,14 @@
     "components": [
      {
       "type": "O3",
-      "value": 12.8
+      "value": 8
      },
      {
       "type": "PM10",
-      "value": 8.8
+      "value": 16.3
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -557,18 +545,18 @@
     "components": [
      {
       "type": "NOx",
-      "value": 49.2
+      "value": 43.8
      },
      {
       "type": "NO2",
-      "value": 24.3
+      "value": 24.9
      },
      {
       "type": "PM10",
-      "value": 19.6
+      "value": 16.7
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   },
   {
@@ -590,11 +578,11 @@
     "components": [
      {
       "type": "NOx",
-      "value": 60.3
+      "value": 68.1
      },
      {
       "type": "NO2",
-      "value": 26.4
+      "value": 27.9
      },
      {
       "type": "O3",
@@ -602,10 +590,10 @@
      },
      {
       "type": "PM10",
-      "value": 27
+      "value": 4.7
      }
     ],
-    "updatedAt": "2026-12-20T15:50:08.243Z"
+    "updatedAt": "2026-12-20T19:50:01.910Z"
    }
   }
  ]
