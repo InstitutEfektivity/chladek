@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chládek – chladná veřejná místa v Praze",
   "attribution": "© OpenStreetMap přispěvatelé (ODbL) + ruční kurace IE",
-  "generated": "2026-12-15T02:51:50Z",
-  "count": 1678
+  "generated": "2026-12-21T11:39:13Z",
+  "count": 1677
  },
  "features": [
   {
@@ -30517,28 +30517,6 @@
     "free_entry": null,
     "opening_hours": null,
     "address": "U Proseckého kostela 5/3, Praha 9",
-    "source": "osm",
-    "note": null
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     14.482752,
-     50.123861
-    ]
-   },
-   "properties": {
-    "id": "osm-way-50110416",
-    "name": "Střížkovská kaplička",
-    "category": "church",
-    "cooling": "natural",
-    "typical_c": null,
-    "free_entry": null,
-    "opening_hours": null,
-    "address": null,
     "source": "osm",
     "note": null
    }
