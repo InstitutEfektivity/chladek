@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "generatedAt": "2026-12-24T12:49:50Z",
+ "generatedAt": "2026-12-25T12:40:42Z",
  "source": "Golemio / Mestska knihovna v Praze (Prazska datova platforma)",
  "features": [
   {
@@ -4092,7 +4092,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4102,7 +4102,7 @@
       "opens": "09:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4112,7 +4112,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4122,7 +4122,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -4132,7 +4132,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4142,7 +4142,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -4152,7 +4152,7 @@
       "opens": "09:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4202,7 +4202,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4212,7 +4212,7 @@
       "opens": "09:00",
       "closes": "17:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4222,7 +4222,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4232,7 +4232,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -4262,7 +4262,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4272,7 +4272,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4282,7 +4282,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4292,7 +4292,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4302,7 +4302,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4312,7 +4312,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4322,7 +4322,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4332,7 +4332,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4342,7 +4342,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4452,7 +4452,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4462,7 +4462,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4472,7 +4472,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4482,7 +4482,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4492,7 +4492,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4502,7 +4502,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4512,7 +4512,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4522,7 +4522,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4582,7 +4582,7 @@
       "opens": "09:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4592,7 +4592,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4602,7 +4602,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4612,7 +4612,7 @@
       "opens": "09:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4622,7 +4622,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4672,7 +4672,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4682,7 +4682,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4692,7 +4692,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4702,7 +4702,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4712,7 +4712,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4722,7 +4722,7 @@
       "opens": "10:00",
       "closes": "17:00",
       "description": "Bežná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4732,7 +4732,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4742,7 +4742,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4752,7 +4752,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4822,7 +4822,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4832,7 +4832,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4842,7 +4842,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4852,7 +4852,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4862,7 +4862,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4872,7 +4872,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4882,7 +4882,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4892,7 +4892,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -4952,7 +4952,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4962,7 +4962,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4972,7 +4972,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4982,7 +4982,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -4992,7 +4992,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5002,7 +5002,7 @@
       "opens": "10:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5012,7 +5012,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5022,7 +5022,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5032,7 +5032,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5102,7 +5102,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5112,7 +5112,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5122,7 +5122,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5132,7 +5132,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5142,7 +5142,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5152,7 +5152,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5162,7 +5162,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5172,7 +5172,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5232,7 +5232,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5242,7 +5242,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -5252,7 +5252,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5262,7 +5262,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5272,7 +5272,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -5282,7 +5282,7 @@
       "opens": "09:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5292,7 +5292,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5302,7 +5302,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5312,7 +5312,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -5322,7 +5322,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5392,7 +5392,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5402,7 +5402,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5412,7 +5412,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5422,7 +5422,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5432,7 +5432,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5442,7 +5442,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5512,7 +5512,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5522,7 +5522,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5532,7 +5532,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5542,7 +5542,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5552,7 +5552,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5562,7 +5562,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5572,7 +5572,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5582,7 +5582,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5642,7 +5642,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5652,7 +5652,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5662,7 +5662,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5672,7 +5672,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5682,7 +5682,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5692,7 +5692,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5702,7 +5702,7 @@
       "opens": "12:00",
       "closes": "17:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5762,7 +5762,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5772,7 +5772,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5782,7 +5782,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5792,7 +5792,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5802,7 +5802,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5812,7 +5812,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5822,7 +5822,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5832,7 +5832,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5892,7 +5892,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5902,7 +5902,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5912,7 +5912,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5922,7 +5922,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5932,7 +5932,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -5942,7 +5942,7 @@
       "opens": "09:00",
       "closes": "15:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -5952,7 +5952,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5962,7 +5962,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -5972,7 +5972,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6042,7 +6042,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6052,7 +6052,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6062,7 +6062,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6072,7 +6072,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6082,7 +6082,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6092,7 +6092,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6102,7 +6102,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6112,7 +6112,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6122,7 +6122,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6132,7 +6132,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6142,7 +6142,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6152,7 +6152,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6232,7 +6232,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6242,7 +6242,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6252,7 +6252,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6262,7 +6262,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6272,7 +6272,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6282,7 +6282,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6292,7 +6292,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6302,7 +6302,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6312,7 +6312,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6322,7 +6322,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6332,7 +6332,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6342,7 +6342,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6422,7 +6422,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6432,7 +6432,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6442,7 +6442,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6452,7 +6452,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6462,7 +6462,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6472,7 +6472,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6482,7 +6482,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -6492,7 +6492,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6502,7 +6502,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6512,7 +6512,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6522,7 +6522,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6532,7 +6532,7 @@
       "opens": "09:00",
       "closes": "21:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -6612,7 +6612,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6622,7 +6622,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6632,7 +6632,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6642,7 +6642,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6652,7 +6652,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6662,7 +6662,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6672,7 +6672,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6682,7 +6682,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6742,7 +6742,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": "2026-08-31T22:00:00.000Z",
       "valid_through": "2026-12-30T23:00:00.000Z",
       "type": "standard"
@@ -6752,7 +6752,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": "2026-08-31T22:00:00.000Z",
       "valid_through": "2026-12-30T23:00:00.000Z",
       "type": "standard"
@@ -6762,7 +6762,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": "2026-08-31T22:00:00.000Z",
       "valid_through": "2026-12-30T23:00:00.000Z",
       "type": "standard"
@@ -6772,7 +6772,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 28. 12. 2026 do 3. 1. 2027",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6782,7 +6782,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 28. 12. 2026 do 3. 1. 2027",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6832,7 +6832,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6842,7 +6842,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6852,7 +6852,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6862,7 +6862,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6872,7 +6872,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6882,7 +6882,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6892,7 +6892,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6902,7 +6902,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6912,7 +6912,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -6982,7 +6982,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -6992,7 +6992,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7002,7 +7002,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7012,7 +7012,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7022,7 +7022,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7032,7 +7032,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7042,7 +7042,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7052,7 +7052,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7112,7 +7112,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7122,7 +7122,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7132,7 +7132,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7142,7 +7142,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7152,7 +7152,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7162,7 +7162,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7172,7 +7172,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7182,7 +7182,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7192,7 +7192,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7262,7 +7262,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7272,7 +7272,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7282,7 +7282,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7292,7 +7292,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7302,7 +7302,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7312,7 +7312,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -7322,7 +7322,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -7332,7 +7332,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -7392,7 +7392,7 @@
       "opens": "13:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7402,7 +7402,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7412,7 +7412,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7422,7 +7422,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -7432,7 +7432,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7442,7 +7442,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -7452,7 +7452,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7462,7 +7462,7 @@
       "opens": "09:00",
       "closes": "15:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7472,7 +7472,7 @@
       "opens": "13:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7482,7 +7482,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7492,7 +7492,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7562,7 +7562,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7572,7 +7572,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7582,7 +7582,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7592,7 +7592,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7602,7 +7602,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7612,7 +7612,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7622,7 +7622,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7632,7 +7632,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7692,7 +7692,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7702,7 +7702,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7712,7 +7712,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7722,7 +7722,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7732,7 +7732,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7742,7 +7742,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7752,7 +7752,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7762,7 +7762,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7822,7 +7822,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7832,7 +7832,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7842,7 +7842,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7852,7 +7852,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7862,7 +7862,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7872,7 +7872,7 @@
       "opens": "09:00",
       "closes": "15:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7882,7 +7882,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7892,7 +7892,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7902,7 +7902,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -7972,7 +7972,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7982,7 +7982,7 @@
       "opens": "09:00",
       "closes": "13:30",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -7992,7 +7992,7 @@
       "opens": "14:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8002,7 +8002,7 @@
       "opens": "12:00",
       "closes": "13:30",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8012,7 +8012,7 @@
       "opens": "14:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8022,7 +8022,7 @@
       "opens": "12:00",
       "closes": "13:30",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8032,7 +8032,7 @@
       "opens": "14:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8042,7 +8042,7 @@
       "opens": "09:00",
       "closes": "13:30",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8052,7 +8052,7 @@
       "opens": "14:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba ",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8062,7 +8062,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8072,7 +8072,7 @@
       "opens": "09:00",
       "closes": "13:30",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8082,7 +8082,7 @@
       "opens": "14:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8092,7 +8092,7 @@
       "opens": "12:00",
       "closes": "13:30",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8102,7 +8102,7 @@
       "opens": "14:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8182,7 +8182,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8192,7 +8192,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8202,7 +8202,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8212,7 +8212,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8222,7 +8222,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8272,7 +8272,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8282,7 +8282,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8292,7 +8292,7 @@
       "opens": "11:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8302,7 +8302,7 @@
       "opens": "11:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8312,7 +8312,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8322,7 +8322,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8332,7 +8332,7 @@
       "opens": "11:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8392,7 +8392,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8402,7 +8402,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -8412,7 +8412,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8422,7 +8422,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -8432,7 +8432,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8442,7 +8442,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -8452,7 +8452,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8462,7 +8462,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -8472,7 +8472,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8482,7 +8482,7 @@
       "opens": "10:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8492,7 +8492,7 @@
       "opens": "10:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -8502,7 +8502,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8512,7 +8512,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -8522,7 +8522,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8532,7 +8532,7 @@
       "opens": "08:00",
       "closes": "10:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "self_service"
@@ -8542,7 +8542,7 @@
       "opens": "08:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8742,7 +8742,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8752,7 +8752,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8762,7 +8762,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8772,7 +8772,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8782,7 +8782,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8792,7 +8792,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8802,7 +8802,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8812,7 +8812,7 @@
       "opens": "12:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8872,7 +8872,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8882,7 +8882,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8892,7 +8892,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8902,7 +8902,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8912,7 +8912,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8922,7 +8922,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -8932,7 +8932,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8942,7 +8942,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -8952,7 +8952,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9022,7 +9022,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9032,7 +9032,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9042,7 +9042,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9052,7 +9052,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9062,7 +9062,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9072,7 +9072,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9082,7 +9082,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9092,7 +9092,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9152,7 +9152,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9162,7 +9162,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9172,7 +9172,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9182,7 +9182,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9192,7 +9192,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9202,7 +9202,7 @@
       "opens": "09:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9212,7 +9212,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9222,7 +9222,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9232,7 +9232,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9302,7 +9302,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9312,7 +9312,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9322,7 +9322,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9332,7 +9332,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9342,7 +9342,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9352,7 +9352,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9362,7 +9362,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9372,7 +9372,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9432,7 +9432,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9442,7 +9442,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9452,7 +9452,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9462,7 +9462,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9472,7 +9472,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9482,7 +9482,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9492,7 +9492,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9502,7 +9502,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9562,7 +9562,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9572,7 +9572,7 @@
       "opens": "11:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9582,7 +9582,7 @@
       "opens": "11:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9592,7 +9592,7 @@
       "opens": "11:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9602,7 +9602,7 @@
       "opens": "09:00",
       "closes": "15:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9612,7 +9612,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9622,7 +9622,7 @@
       "opens": "11:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9632,7 +9632,7 @@
       "opens": "11:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9692,7 +9692,7 @@
       "opens": "13:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9702,7 +9702,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9712,7 +9712,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9722,7 +9722,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9732,7 +9732,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9742,7 +9742,7 @@
       "opens": "10:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9752,7 +9752,7 @@
       "opens": "10:00",
       "closes": "13:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -9762,7 +9762,7 @@
       "opens": "10:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -9772,7 +9772,7 @@
       "opens": "13:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9782,7 +9782,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9792,7 +9792,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9882,7 +9882,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9892,7 +9892,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9902,7 +9902,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9912,7 +9912,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9922,7 +9922,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -9932,7 +9932,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9942,7 +9942,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -9952,7 +9952,7 @@
       "opens": "09:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10012,7 +10012,7 @@
       "opens": "13:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10022,7 +10022,7 @@
       "opens": "16:00",
       "closes": "20:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10032,7 +10032,7 @@
       "opens": "15:00",
       "closes": "17:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10062,7 +10062,7 @@
       "opens": "14:00",
       "closes": "20:00",
       "description": "Vstupenky v sobotu a v neděli hodinu před představením",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10072,7 +10072,7 @@
       "opens": "14:00",
       "closes": "20:00",
       "description": "Vstupenky v sobotu a v neděli hodinu před představením",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10082,7 +10082,7 @@
       "opens": "14:00",
       "closes": "20:00",
       "description": "Vstupenky v sobotu a v neděli hodinu před představením",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10092,7 +10092,7 @@
       "opens": "14:00",
       "closes": "20:00",
       "description": "Vstupenky v sobotu a v neděli hodinu před představením",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10102,7 +10102,7 @@
       "opens": "14:00",
       "closes": "20:00",
       "description": "Vstupenky v sobotu a v neděli hodinu před představením",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10132,7 +10132,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10142,7 +10142,7 @@
       "opens": "10:00",
       "closes": "18:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10152,7 +10152,7 @@
       "opens": "13:00",
       "closes": "18:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10192,7 +10192,7 @@
       "opens": "13:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10202,7 +10202,7 @@
       "opens": "13:00",
       "closes": "14:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10212,7 +10212,7 @@
       "opens": "17:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10222,7 +10222,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10232,7 +10232,7 @@
       "opens": "09:00",
       "closes": "14:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10242,7 +10242,7 @@
       "opens": "17:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10252,7 +10252,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10262,7 +10262,7 @@
       "opens": "09:00",
       "closes": "14:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10272,7 +10272,7 @@
       "opens": "17:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10282,7 +10282,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10292,7 +10292,7 @@
       "opens": "09:00",
       "closes": "14:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10302,7 +10302,7 @@
       "opens": "17:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10312,7 +10312,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10322,7 +10322,7 @@
       "opens": "09:00",
       "closes": "14:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10332,7 +10332,7 @@
       "opens": "17:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10342,7 +10342,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10352,7 +10352,7 @@
       "opens": "09:00",
       "closes": "20:00",
       "description": "Otevírací doba (s obsluhou knihovníka 14:00-17:00)",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "self_service"
@@ -10382,7 +10382,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10392,7 +10392,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10402,7 +10402,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10412,7 +10412,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10422,7 +10422,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10432,7 +10432,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10442,7 +10442,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10452,7 +10452,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10512,7 +10512,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10522,7 +10522,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10532,7 +10532,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10542,7 +10542,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10552,7 +10552,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10562,7 +10562,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -10572,7 +10572,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -10582,7 +10582,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-27T23:00:00.000Z",
       "type": "standard"
@@ -10642,7 +10642,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10652,7 +10652,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10662,7 +10662,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10672,7 +10672,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10682,7 +10682,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10692,7 +10692,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10702,7 +10702,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10712,7 +10712,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10772,7 +10772,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10782,7 +10782,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10792,7 +10792,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10802,7 +10802,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10812,7 +10812,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10822,7 +10822,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10832,7 +10832,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10842,7 +10842,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10902,7 +10902,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10912,7 +10912,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10922,7 +10922,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10932,7 +10932,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10942,7 +10942,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -10952,7 +10952,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10962,7 +10962,7 @@
       "opens": "09:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -10972,7 +10972,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -11032,7 +11032,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11042,7 +11042,7 @@
       "opens": "09:00",
       "closes": "12:30",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11052,7 +11052,7 @@
       "opens": "13:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11062,7 +11062,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11072,7 +11072,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11082,7 +11082,7 @@
       "opens": "09:00",
       "closes": "12:30",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11092,7 +11092,7 @@
       "opens": "13:00",
       "closes": "16:00",
       "description": "Běžná otevírací doba",
-      "is_default": true,
+      "is_default": false,
       "valid_from": null,
       "valid_through": null,
       "type": "standard"
@@ -11102,7 +11102,7 @@
       "opens": "13:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -11112,7 +11112,7 @@
       "opens": "09:00",
       "closes": "12:30",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -11122,7 +11122,7 @@
       "opens": "13:00",
       "closes": "16:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
@@ -11132,7 +11132,7 @@
       "opens": "12:00",
       "closes": "19:00",
       "description": "Vánoce od 21. 12. 2026 do 27. 12. 2026",
-      "is_default": false,
+      "is_default": true,
       "valid_from": "2026-12-20T23:00:00.000Z",
       "valid_through": "2026-12-26T23:00:00.000Z",
       "type": "standard"
