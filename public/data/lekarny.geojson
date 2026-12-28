@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chladek - lekarny (SUKL, autoritativni; AC z titulu uchovavani leciv)",
   "attribution": "Zdroj: SUKL (Seznam lekaren); souradnice (c) OpenStreetMap prispevatele (ODbL)",
-  "generated": "2026-12-15T02:49:49Z",
-  "count": 233
+  "generated": "2026-12-28T17:14:49Z",
+  "count": 234
  },
  "features": [
   {
@@ -4260,6 +4260,26 @@
     "id": "sukl-04995470",
     "name": "Nuselská lékárna",
     "address": "Táborská 321/59, 14000 Praha",
+    "web": null,
+    "pohotovost": false,
+    "cooling": "ac",
+    "tier": "A",
+    "source": "SÚKL"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.513801,
+     50.011689
+    ]
+   },
+   "properties": {
+    "id": "sukl-00203112246",
+    "name": "OOVL - Lékárna Rohožník s.r.o.",
+    "address": "K Hrnčířům 263, 14900 Praha",
     "web": null,
     "pohotovost": false,
     "cooling": "ac",

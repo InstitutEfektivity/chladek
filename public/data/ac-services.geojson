@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chladek - klimatizovane sluzby/provozovny jako body (supermarket, banka, fitness, hotel 4*/5*)",
   "attribution": "(c) OpenStreetMap prispevatele (ODbL)",
-  "generated": "2026-12-15T02:49:03Z",
-  "count": 798
+  "generated": "2026-12-28T17:14:44Z",
+  "count": 800
  },
  "features": [
   {
@@ -2892,6 +2892,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.471801,
+     50.089842
+    ]
+   },
+   "properties": {
+    "id": "osm-node-544354880",
+    "name": "Studio Rovnováha",
+    "brand": null,
+    "kind": "fitness",
+    "cooling": "ac",
+    "tier": "B",
+    "address": null,
+    "source": "OSM"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.487928,
      50.075178
     ]
@@ -3883,7 +3903,7 @@
     "kind": "supermarket",
     "cooling": "ac",
     "tier": "A",
-    "address": null,
+    "address": "Vinohradská 2405/190",
     "source": "OSM"
    }
   },
@@ -6912,6 +6932,26 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.451486,
+     50.106055
+    ]
+   },
+   "properties": {
+    "id": "osm-node-3650150791",
+    "name": "Yoga Centrum",
+    "brand": null,
+    "kind": "fitness",
+    "cooling": "ac",
+    "tier": "B",
+    "address": null,
+    "source": "OSM"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      14.447096,
      50.07893
     ]
@@ -9232,8 +9272,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     14.451461,
-     50.106062
+     14.451481,
+     50.106111
     ]
    },
    "properties": {
@@ -15278,8 +15318,8 @@
    },
    "properties": {
     "id": "osm-way-485838887",
-    "name": "UniCredit",
-    "brand": "UniCredit",
+    "name": "UniCredit Bank",
+    "brand": "UniCredit Bank",
     "kind": "bank",
     "cooling": "ac",
     "tier": "A",
