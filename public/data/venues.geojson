@@ -3,8 +3,8 @@
  "metadata": {
   "title": "Chládek – chladná veřejná místa v Praze",
   "attribution": "© OpenStreetMap přispěvatelé (ODbL) + ruční kurace IE",
-  "generated": "2026-12-21T11:39:13Z",
-  "count": 1677
+  "generated": "2026-12-28T12:53:10Z",
+  "count": 1676
  },
  "features": [
   {
@@ -21541,28 +21541,6 @@
     "free_entry": null,
     "opening_hours": "Mo-Fr 08:00-19:00",
     "address": "Burešova 1660/1, Praha 8",
-    "source": "osm",
-    "note": null
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     14.468639,
-     50.126924
-    ]
-   },
-   "properties": {
-    "id": "osm-node-652204975",
-    "name": "Jestar",
-    "category": "shop_ac",
-    "cooling": "ac",
-    "typical_c": 23,
-    "free_entry": null,
-    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00",
-    "address": "Střelničná 1660/31, Praha 8",
     "source": "osm",
     "note": null
    }
